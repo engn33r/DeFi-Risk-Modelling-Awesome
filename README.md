@@ -105,5 +105,6 @@ This repository is a compilation of DeFi cryptoeconomic research and risk modell
 - [Curve stablecoin simulation tool](https://github.com/xenophonlabs/crvUSDrisk)
 - [DELV agent-based simulation tool](https://github.com/delvtech/elf-simulations)
 - Uniswap v3 simulator [option 1](https://github.com/Bella-DeFinTech/uniswap-v3-simulator), [option 2](https://github.com/aloelabs/uniswap-simulator), [option 3](https://github.com/DefiLab-xyz/uniswap-v3-simulator)
+- [IMBA Wallet KYT & Agent API](https://api-docs.imbawallet.com/agent) - OpenAPI 3.0.3 & MIT MCP servers exposing paid KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) alongside Ed25519 prepaid spend-only accounts with zero crypto-withdrawal endpoints.
 
 ## Other Resources
