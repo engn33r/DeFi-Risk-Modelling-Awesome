@@ -98,6 +98,7 @@ This repository is a compilation of DeFi cryptoeconomic research and risk modell
 
 ## Tools
 
+- [BaseGuard Token Risk & Pre-Trade Simulation Oracle](https://github.com/m-yusufuysal/x402) (deterministic Base & Solana contract risk scoring, EIP-1967 proxy inspection, DEX slippage/liquidity depth & flashloan arb `eth_call` simulation via x402/MCP)
 - [Euler Oracle Manipulation Tool](https://oracle.euler.finance/)
 - [Chaos Lab Uniswap v3 Oracle Manipulation Risk](https://community.chaoslabs.xyz/uniswap/twap)
 - [Agent Buttercup simulation engine](https://github.com/Cozy-Finance/agent-buttercup)
