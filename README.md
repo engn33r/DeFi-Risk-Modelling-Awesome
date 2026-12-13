@@ -105,5 +105,6 @@ This repository is a compilation of DeFi cryptoeconomic research and risk modell
 - [Curve stablecoin simulation tool](https://github.com/xenophonlabs/crvUSDrisk)
 - [DELV agent-based simulation tool](https://github.com/delvtech/elf-simulations)
 - Uniswap v3 simulator [option 1](https://github.com/Bella-DeFinTech/uniswap-v3-simulator), [option 2](https://github.com/aloelabs/uniswap-simulator), [option 3](https://github.com/DefiLab-xyz/uniswap-v3-simulator)
+- [Holosol Verifiable x402 Arena](https://holosol.xyz/api/x402/arena) ([GitHub](https://github.com/staccDOTsol/holosol-iaas)) - Live mainnet-verifiable DeFi EV and fractional-Kelly allocation API & MCP server (`https://holosol.xyz/mcp`, `https://ftl.holosol.xyz/mcp`) aggregating on-chain Sanctum LST floor spreads, IL-adjusted Solana 37-DEX LP fee yields, and multi-chain JSON-RPC proofs.
 
 ## Other Resources
