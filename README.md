@@ -105,5 +105,6 @@ This repository is a compilation of DeFi cryptoeconomic research and risk modell
 - [Curve stablecoin simulation tool](https://github.com/xenophonlabs/crvUSDrisk)
 - [DELV agent-based simulation tool](https://github.com/delvtech/elf-simulations)
 - Uniswap v3 simulator [option 1](https://github.com/Bella-DeFinTech/uniswap-v3-simulator), [option 2](https://github.com/aloelabs/uniswap-simulator), [option 3](https://github.com/DefiLab-xyz/uniswap-v3-simulator)
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign transaction simulation, token honeypot/sell-tax round-trip analyzer, and EIP-712/ERC-4337/EIP-7702/DeFi lending risk scoring engine across 10 EVM chains and Solana.
 
 ## Other Resources
