@@ -98,6 +98,7 @@ This repository is a compilation of DeFi cryptoeconomic research and risk modell
 
 ## Tools
 
+- [Perp DEX Analytics Toolkit](https://github.com/sdsaw3/perp-dex-analytics-toolkit) - Open-source zero-dependency Python CLI and library for empirical perpetual DEX execution cost (CPM) modeling, 206,974-round microstructure benchmark analysis, and 29-venue funding rate spread scanning.
 - [Euler Oracle Manipulation Tool](https://oracle.euler.finance/)
 - [Chaos Lab Uniswap v3 Oracle Manipulation Risk](https://community.chaoslabs.xyz/uniswap/twap)
 - [Agent Buttercup simulation engine](https://github.com/Cozy-Finance/agent-buttercup)
